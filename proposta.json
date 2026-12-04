@@ -1,0 +1,377 @@
+{
+  "slug": "fisiocampo",
+  "negocio": {
+    "nome": "Fisiocampo",
+    "logo": "brand/logo.png",
+    "whatsapp": "5551992600032",
+    "telefone": "(51) 99260-0032",
+    "funcionamento": {
+      "seg": "07:00-20:00",
+      "ter": "07:00-20:00",
+      "qua": "07:00-20:00",
+      "qui": "07:00-20:00",
+      "sex": "07:00-20:00",
+      "sab": null,
+      "dom": null
+    },
+    "unidades": [
+      {
+        "bairro": "Menino Deus · Porto Alegre",
+        "endereco": "R. Barão do Guaíba, 612 – Menino Deus, Porto Alegre – RS, 90850-120",
+        "telefone": "(51) 99260-0032",
+        "horario": "Segunda a sexta, das 7h às 20h"
+      }
+    ]
+  },
+  "marca": {
+    "brand": "#3A1420",
+    "brand2": "#2A0E17",
+    "ink": "#24121A",
+    "bg": "#FBF7F5",
+    "pulse": "#E5194A",
+    "radius": "14px",
+    "registro": "editorial",
+    "fontDisplay": "Outfit",
+    "fontBody": "Figtree",
+    "tomHero": "claro",
+    "tomCorpo": "claro"
+  },
+  "secoes": [
+    {
+      "id": "header",
+      "variant": "sticky-cta",
+      "data": {
+        "links": [
+          {
+            "texto": "Serviços",
+            "href": "#tratamentos"
+          },
+          {
+            "texto": "A casa",
+            "href": "#a-casa"
+          },
+          {
+            "texto": "Como começar",
+            "href": "#como-funciona"
+          },
+          {
+            "texto": "Onde fica",
+            "href": "#unidades"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hero",
+      "variant": "moldura",
+      "data": {
+        "eyebrow": "Menino Deus · Porto Alegre",
+        "h1": "Movimento acompanhado, aula por aula.",
+        "lead": "Pilates com aparelhos, fisioterapia, osteopatia e mais cinco especialidades numa casa da Rua Barão do Guaíba. Para quem quer sair da dor e para quem quer continuar independente.",
+        "cta": "Agendar avaliação",
+        "ctaSecundario": "Ver serviços",
+        "ctaSecundarioHref": "#tratamentos",
+        "imagem": "midia/fachada.jpg",
+        "imagemAlt": "Fachada branca da Fisiocampo na Rua Barão do Guaíba, com a placa dos serviços ao lado da porta",
+        "tarja": [
+          "Há 30 anos no Menino Deus",
+          "Nota 4,9 com 81 avaliações",
+          "Oito especialidades na mesma casa",
+          "Entrada acessível para cadeira de rodas"
+        ]
+      }
+    },
+    {
+      "id": "fita",
+      "variant": "inclinada",
+      "data": {
+        "itens": [
+          "Pilates",
+          "Fisioterapia",
+          "Massoterapia",
+          "Osteopatia",
+          "Psicologia",
+          "Acupuntura",
+          "Fisioterapia pélvica",
+          "Nutrição"
+        ]
+      }
+    },
+    {
+      "id": "manifesto",
+      "variant": "pagina",
+      "data": {
+        "eyebrow": "O jeito da casa",
+        "texto": [
+          "Na Fisiocampo, a professora fica do lado do aparelho. Cada exercício é corrigido enquanto acontece, e a aula muda conforme o corpo responde naquele dia.",
+          "Tem aluna que chegou aos 80 anos e aluna que mudou de bairro e continuou vindo. O que segura gente por tanto tempo é simples: ser recebido pelo nome e sair melhor do que entrou."
+        ],
+        "imagem": "midia/estudio.jpg",
+        "imagemAlt": "Estúdio de pilates da Fisiocampo com cadillac, reformer e barril de madeira, bolas e faixas penduradas"
+      }
+    },
+    {
+      "id": "tratamentos",
+      "variant": "pilha",
+      "data": {
+        "titulo": "O que se faz aqui",
+        "lead": "Oito especialidades no mesmo endereço. A avaliação ajuda a decidir por onde começar.",
+        "itens": [
+          {
+            "nome": "Pilates com aparelhos",
+            "icone": "coluna",
+            "descricao": "Aulas no cadillac, no reformer, na chair e no barril, com a professora acompanhando cada movimento. Para fortalecer, ganhar mobilidade e manter a independência em qualquer idade."
+          },
+          {
+            "nome": "Fisioterapia",
+            "icone": "osso",
+            "descricao": "Reabilitação de lesões, dores de coluna e articulações e recuperação depois de cirurgia, com plano de sessões feito a partir da avaliação."
+          },
+          {
+            "nome": "Osteopatia",
+            "icone": "mao",
+            "descricao": "Terapia manual que olha o corpo como um todo para tratar dor e restrição de movimento."
+          },
+          {
+            "nome": "Fisioterapia pélvica",
+            "icone": "mulher",
+            "descricao": "Cuidado do assoalho pélvico: incontinência, pré e pós-parto e dor pélvica, em sala reservada."
+          },
+          {
+            "nome": "Massoterapia e acupuntura",
+            "icone": "spa",
+            "descricao": "Para aliviar tensão muscular e dor e complementar o tratamento de fisioterapia e pilates."
+          },
+          {
+            "nome": "Psicologia e nutrição",
+            "icone": "nutricao",
+            "descricao": "Atendimento individual em consultório, para quem quer cuidar da saúde por inteiro no mesmo lugar."
+          }
+        ]
+      }
+    },
+    {
+      "custom": "blocos/placa.html"
+    },
+    {
+      "id": "tecnologias",
+      "variant": "grade",
+      "data": {
+        "titulo": "Os aparelhos do estúdio",
+        "itens": [
+          {
+            "nome": "Cadillac",
+            "icone": "coluna",
+            "detalhe": "a mesa com estrutura de barras, molas e alças"
+          },
+          {
+            "nome": "Reformer",
+            "icone": "check",
+            "detalhe": "o carrinho com molas, base das aulas"
+          },
+          {
+            "nome": "Chair",
+            "icone": "pe",
+            "detalhe": "força de pernas, equilíbrio e postura"
+          },
+          {
+            "nome": "Barril e espaldar",
+            "icone": "osso",
+            "detalhe": "alongamento e mobilidade da coluna"
+          }
+        ]
+      }
+    },
+    {
+      "id": "numeros",
+      "variant": "vivo",
+      "data": {
+        "titulo": "A Fisiocampo em números",
+        "itens": [
+          {
+            "valor": "30",
+            "rotulo": "anos no Menino Deus",
+            "contar": 30
+          },
+          {
+            "valor": "4,9",
+            "rotulo": "nota no Google"
+          },
+          {
+            "valor": "81",
+            "rotulo": "avaliações de alunos e pacientes",
+            "contar": 81
+          },
+          {
+            "valor": "8",
+            "rotulo": "especialidades na mesma casa",
+            "contar": 8
+          }
+        ]
+      }
+    },
+    {
+      "id": "conversa",
+      "variant": "celular",
+      "data": {
+        "eyebrow": "Pelo WhatsApp",
+        "titulo": "A primeira pergunta quase sempre é esta",
+        "lead": "Idade, dor ou falta de prática não impedem de começar. A avaliação diz como.",
+        "cta": "Perguntar no WhatsApp",
+        "contato": "Fisiocampo",
+        "mensagens": [
+          {
+            "de": "paciente",
+            "texto": "Oi! Minha mãe tem 78 anos e nunca fez pilates. Ela pode começar?"
+          },
+          {
+            "de": "clinica",
+            "texto": "Oi! Pode sim, temos alunas dessa idade e mais."
+          },
+          {
+            "de": "clinica",
+            "texto": "A primeira vez é uma avaliação: a fisioterapeuta conversa com ela, vê os movimentos e monta o plano de aulas."
+          },
+          {
+            "de": "paciente",
+            "texto": "Que ótimo. Tem horário de manhã?"
+          },
+          {
+            "de": "clinica",
+            "texto": "Tem, abrimos às 7h. Quer que eu veja um horário essa semana?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "galeria",
+      "variant": "faixa",
+      "data": {
+        "titulo": "Por dentro da casa",
+        "lead": "Recepção, salas de terapia e consultórios, no mesmo andar do estúdio.",
+        "itens": [
+          {
+            "imagem": "midia/recepcao.jpg",
+            "legenda": "Recepção"
+          },
+          {
+            "imagem": "midia/sala-rosa.jpg",
+            "legenda": "Sala de atendimento"
+          },
+          {
+            "imagem": "midia/consultorio.jpg",
+            "legenda": "Consultório"
+          },
+          {
+            "imagem": "midia/sala-terapia.jpg",
+            "legenda": "Sala de terapia"
+          }
+        ]
+      }
+    },
+    {
+      "id": "passos",
+      "variant": "timeline",
+      "data": {
+        "titulo": "Como começar",
+        "itens": [
+          {
+            "titulo": "Chame no WhatsApp",
+            "icone": "conversa",
+            "texto": "Conte o que está sentindo ou o que quer melhorar. A recepção marca a avaliação."
+          },
+          {
+            "titulo": "Avaliação",
+            "icone": "estetoscopio",
+            "texto": "Conversa e teste de movimentos para entender a dor, a postura e o objetivo."
+          },
+          {
+            "titulo": "Plano de aulas ou sessões",
+            "icone": "agenda",
+            "texto": "Pilates, fisioterapia ou os dois, nos dias e horários que cabem na sua semana."
+          },
+          {
+            "titulo": "Acompanhamento",
+            "icone": "check",
+            "texto": "A professora segue cada movimento e ajusta o plano conforme você evolui."
+          }
+        ]
+      }
+    },
+    {
+      "id": "depoimentos",
+      "variant": "citacoes",
+      "data": {
+        "titulo": "Quem frequenta",
+        "itens": [
+          {
+            "texto": "Tenho 77 anos e há anos faço pilates na Fisiocampo. Me dá a possibilidade de viver sem dores e totalmente independente. Morava na zona sul, mudei para a zona norte, mas não mudei de clínica.",
+            "autor": "Elza M.",
+            "contexto": "Aluna de pilates · Google"
+          },
+          {
+            "texto": "Minha mãe completou 80 anos e começamos no segundo semestre de 2025. As professoras acompanham cada movimento dos alunos.",
+            "autor": "Andréa B.",
+            "contexto": "Filha de aluna · Google"
+          },
+          {
+            "texto": "Desde a recepção até os instrutores de pilates e fisioterapia, sempre gentis, eficientes e preocupados com o bem-estar dos pacientes.",
+            "autor": "Alba B.",
+            "contexto": "Paciente · Google"
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "variant": "acordeao",
+      "data": {
+        "titulo": "Perguntas frequentes",
+        "itens": [
+          {
+            "p": "Nunca fiz pilates. Posso começar?",
+            "r": "Pode. A primeira etapa é uma avaliação, e as aulas partem do que o seu corpo consegue fazer hoje."
+          },
+          {
+            "p": "Tem idade máxima?",
+            "r": "Não. A casa tem alunas de 77 e 80 anos que fazem pilates com acompanhamento de perto."
+          },
+          {
+            "p": "A clínica é acessível?",
+            "r": "Sim. A entrada, o banheiro e o estacionamento têm acessibilidade para cadeira de rodas."
+          },
+          {
+            "p": "Qual é o horário?",
+            "r": "De segunda a sexta, das 7h às 20h. Sábado e domingo a clínica fecha."
+          },
+          {
+            "p": "Além do pilates, o que mais tem?",
+            "r": "Fisioterapia, fisioterapia pélvica, osteopatia, massoterapia, acupuntura, psicologia e nutrição, todos no mesmo endereço."
+          }
+        ]
+      }
+    },
+    {
+      "id": "unidades",
+      "variant": "unica",
+      "data": {
+        "titulo": "Na Barão do Guaíba, no Menino Deus",
+        "imagem": "midia/corredor.jpg"
+      }
+    },
+    {
+      "id": "cta-final",
+      "variant": "bloco-cheio",
+      "data": {
+        "h2": "Marque a sua avaliação.",
+        "lead": "Pelo WhatsApp, de segunda a sexta, das 7h às 20h.",
+        "cta": "Chamar no WhatsApp"
+      }
+    },
+    {
+      "id": "footer",
+      "variant": "assinatura",
+      "data": {}
+    }
+  ]
+}

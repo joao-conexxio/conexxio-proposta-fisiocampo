@@ -1,0 +1,51 @@
+<section class="blk-placa" id="a-casa">
+  <div class="wrap blk-placa__in">
+    <div class="blk-placa__txt">
+      <p class="blk-placa__eyebrow" data-reveal>Rua Barão do Guaíba, 612</p>
+      <h2 class="blk-placa__titulo" data-reveal>Trinta anos, uma placa e oito nomes nela</h2>
+      <p class="blk-placa__lead" data-acende>Quem passa pela Barão do Guaíba lê na fachada tudo o que acontece lá dentro. Pilates e fisioterapia dividem a casa com massoterapia, osteopatia, psicologia, acupuntura, fisioterapia pélvica e nutrição. Tudo no mesmo endereço, com a mesma recepção.</p>
+      <ul class="blk-placa__fatos">
+        <li data-reveal style="--d:0ms"><span class="blk-placa__ico"><!--icone:estrela--></span><span><strong data-count="30">30</strong> anos no Menino Deus</span></li>
+        <li data-reveal style="--d:90ms"><span class="blk-placa__ico"><!--icone:local--></span><span>Entrada, banheiro e vaga com acessibilidade para cadeira de rodas</span></li>
+        <li data-reveal style="--d:180ms"><span class="blk-placa__ico"><!--icone:agenda--></span><span>Segunda a sexta, das 7h às 20h</span></li>
+      </ul>
+    </div>
+    <div class="blk-placa__placa" aria-label="Placa da fachada com os serviços da Fisiocampo">
+      <p class="blk-placa__marca" data-reveal>Fisiocampo</p>
+      <p class="blk-placa__slogan" data-reveal>O melhor da vida</p>
+      <ol class="blk-placa__lista">
+        <li data-reveal style="--d:0ms">Pilates</li>
+        <li data-reveal style="--d:70ms">Fisioterapia</li>
+        <li data-reveal style="--d:140ms">Massoterapia</li>
+        <li data-reveal style="--d:210ms">Osteopatia</li>
+        <li data-reveal style="--d:280ms">Psicologia</li>
+        <li data-reveal style="--d:350ms">Acupuntura</li>
+        <li data-reveal style="--d:420ms">Fisio pélvica</li>
+        <li data-reveal style="--d:490ms">Nutrição</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<style>
+.blk-placa{padding-block:var(--sp-section);background:var(--bg-2);color:var(--ink)}
+.blk-placa__in{display:grid;gap:var(--sp-5)}
+.blk-placa__eyebrow{margin:0;font-family:var(--f-body);font-size:var(--t-label);letter-spacing:var(--eyebrow-track);text-transform:uppercase;color:var(--pulse)}
+.blk-placa__titulo{margin:var(--sp-2) 0 0;font-family:var(--f-display);font-size:var(--t-h2);line-height:var(--lh-display);text-wrap:balance;color:var(--ink)}
+.blk-placa__lead{margin:var(--sp-3) 0 0;max-width:34rem;font-size:1.1rem;line-height:1.65;color:var(--ink)}
+.blk-placa__fatos{list-style:none;margin:var(--sp-4) 0 0;padding:0;display:grid;gap:var(--sp-2)}
+.blk-placa__fatos li{display:flex;gap:var(--sp-2);align-items:center;padding:var(--sp-3);background:var(--bg);border:1px solid var(--line);border-radius:var(--r-lg);line-height:1.45;color:var(--ink-soft)}
+.blk-placa__fatos strong{font-family:var(--f-display);font-size:1.4rem;color:var(--ink)}
+.blk-placa__ico{display:inline-flex;flex:none;width:1.5rem;height:1.5rem;color:var(--pulse)}
+.blk-placa__ico svg{width:100%;height:100%}
+.blk-placa__placa{position:relative;padding:var(--sp-5) var(--sp-4);background:var(--bg);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:0 30px 60px -40px var(--brand);text-align:center;overflow:hidden}
+.blk-placa__placa::before{content:"";position:absolute;top:0;right:0;width:5.5rem;height:5.5rem;background:var(--pulse);border-bottom-left-radius:100%;opacity:.9}
+.blk-placa__marca{margin:0;font-family:var(--f-display);font-size:clamp(1.9rem,7vw,2.6rem);letter-spacing:.04em;text-transform:uppercase;color:var(--brand)}
+.blk-placa__slogan{margin:.2rem 0 0;font-weight:600;color:var(--pulse)}
+.blk-placa__lista{list-style:none;margin:var(--sp-4) 0 0;padding:var(--sp-4) 0 0;border-top:1px solid var(--line);display:grid;gap:.35rem}
+.blk-placa__lista li{font-family:var(--f-display);font-weight:600;font-size:clamp(1.15rem,5vw,1.5rem);letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+@media (min-width:64rem){
+  .blk-placa__in{grid-template-columns:7fr 5fr;gap:5rem;align-items:center}
+  .blk-placa__placa{padding:var(--sp-6,4rem) var(--sp-5)}
+}
+</style>
